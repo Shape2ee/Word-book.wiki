@@ -2,4 +2,4 @@
 - 기록
   - 데일리스크럼<br>
     - [1주차](https://github.com/Shape2ee/Word-book/wiki/1주차)<br>
-
+    - [2주차](https://github.com/Shape2ee/Word-book/wiki/2주차)<br>
